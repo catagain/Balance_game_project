@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="LevelDef" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://Scripts/data/LevelDef.gd" id="1_leveldef"]
+[ext_resource type="Resource" path="res://Data/Levels/level_001_opening_left.tres" id="2_left_team"]
+[ext_resource type="Resource" path="res://Data/Levels/level_001_opening_right.tres" id="3_right_team"]
+[ext_resource type="PackedScene" path="res://Scenes/Maps/default_board.tscn" id="4_map"]
+
+[resource]
+script = ExtResource("1_leveldef")
+id = &"level_001_opening"
+display_name = "Opening Skirmish"
+description = "群戰測試關卡，地圖加大、地形起伏更強且中央有障礙。雙方為 fighter 主力並加入 healer 與 tank。"
+map_scene = ExtResource("4_map")
+map_id = &"default_board"
+tile_size = 2.0
+round_time_limit = 90.0
+map_rotation_speed = 1.2
+left_team = ExtResource("2_left_team")
+right_team = ExtResource("3_right_team")
+rules_overrides = {
+"retreat_edge_inset": 0.0
+}
+meta = {
+"recommended_score": 0,
+"theme": "grassland"
+}

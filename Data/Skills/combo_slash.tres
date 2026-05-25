@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="SkillDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/data/SkillDef.gd" id="1_skilldef"]
+
+[resource]
+script = ExtResource("1_skilldef")
+id = &"combo_slash"
+display_name = "Combo Slash"
+trigger_hits = 5
+power_ratio = 1.5
+target_rule = &"random_nearby_enemy"
+effect_type = &"damage"
+params = {
+"def_ratio": 0.45
+}

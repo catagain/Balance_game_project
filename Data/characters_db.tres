@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CharacterDatabase" load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://Scripts/data/CharacterDatabase.gd" id="1_characterdb"]
+[ext_resource type="Resource" path="res://Data/Characters/fighter_basic.tres" id="2_fighter"]
+[ext_resource type="Resource" path="res://Data/Characters/healer_basic.tres" id="3_healer"]
+[ext_resource type="Resource" path="res://Data/Characters/tank_basic.tres" id="4_tank"]
+[ext_resource type="Resource" path="res://Data/Characters/archer_basic.tres" id="5_archer"]
+[ext_resource type="Resource" path="res://Data/Characters/bloodlord_basic.tres" id="6_bloodlord"]
+
+[resource]
+script = ExtResource("1_characterdb")
+characters = [ExtResource("2_fighter"), ExtResource("3_healer"), ExtResource("4_tank"), ExtResource("5_archer"), ExtResource("6_bloodlord")]

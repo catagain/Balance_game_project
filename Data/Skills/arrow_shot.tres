@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="SkillDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/data/SkillDef.gd" id="1_skilldef"]
+
+[resource]
+script = ExtResource("1_skilldef")
+id = &"arrow_shot"
+display_name = "Arrow Shot"
+trigger_hits = 4
+power_ratio = 1.3
+target_rule = &"nearest_enemy"
+effect_type = &"damage"
+params = {
+"def_ratio": 0.3
+}

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cmyqtq10wuvr5"]
+
+[ext_resource type="Script" path="res://Scripts/GameBoard.gd" id="1_board"]
+
+[node name="GameWorld" type="Node3D" unique_id=476925387]
+script = ExtResource("1_board")

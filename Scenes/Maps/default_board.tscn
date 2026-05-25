@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/BoardMap.gd" id="1_boardmap"]
+
+[node name="DefaultBoard" type="Node3D"]
+script = ExtResource("1_boardmap")
+board_width = 26
+board_depth = 22
+tile_size = 2.0
+tile_box_size = Vector3(1.85, 0.35, 1.85)
+height_amp_x = 0.85
+height_amp_z = 0.6
+freq_x = 0.45
+freq_z = 0.6
+base_color = Color(0.18, 0.24, 0.30, 1)
+height_tint = Color(0.16, 0.10, 0.08, 1)
+middle_obstacles_enabled = true
+obstacle_count = 5
+obstacle_radius = 1.7
+obstacle_height = 2.5
+obstacle_spacing = 7.2
+obstacle_z_step = 3.6
+obstacle_color = Color(0.42, 0.36, 0.3, 1)

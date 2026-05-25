@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="SkillDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/data/SkillDef.gd" id="1_skilldef"]
+
+[resource]
+script = ExtResource("1_skilldef")
+id = &"healing_wave"
+display_name = "Healing Wave"
+trigger_hits = 4
+power_ratio = 2.2
+target_rule = &"lowest_hp_ally"
+effect_type = &"heal"
+params = {
+"range": 8.0
+}

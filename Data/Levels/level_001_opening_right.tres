@@ -1,0 +1,158 @@
+[gd_resource type="Resource" script_class="TeamSetupDef" load_steps=32 format=3]
+
+[ext_resource type="Script" path="res://Scripts/data/TeamSetupDef.gd" id="1_teamsetup"]
+[ext_resource type="Script" path="res://Scripts/data/UnitPlacementDef.gd" id="2_unitplacement"]
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_1"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(6, -8)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_2"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(6, -4)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_3"]
+script = ExtResource("2_unitplacement")
+character_id = &"tank_basic"
+position = Vector2(6, 0)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_4"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(6, 4)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_5"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(6, 8)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_6"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(8, -8)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_7"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(8, -4)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_8"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(8, 0)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_9"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(8, 4)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_10"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(8, 8)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_11"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(10, -8)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_12"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(10, -4)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_13"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(10, 0)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_14"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(10, 4)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_15"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(10, 8)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_16"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(12, -8)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_17"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(12, -4)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_18"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(12, 0)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_19"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(12, 4)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_20"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(12, 8)
+
+[sub_resource type="Resource" id="UnitPlacementDef_archer_1"]
+script = ExtResource("2_unitplacement")
+character_id = &"archer_basic"
+position = Vector2(14, -8)
+
+[sub_resource type="Resource" id="UnitPlacementDef_archer_2"]
+script = ExtResource("2_unitplacement")
+character_id = &"archer_basic"
+position = Vector2(14, -4)
+
+[sub_resource type="Resource" id="UnitPlacementDef_archer_3"]
+script = ExtResource("2_unitplacement")
+character_id = &"archer_basic"
+position = Vector2(14, 0)
+
+[sub_resource type="Resource" id="UnitPlacementDef_archer_4"]
+script = ExtResource("2_unitplacement")
+character_id = &"archer_basic"
+position = Vector2(14, 4)
+
+[sub_resource type="Resource" id="UnitPlacementDef_archer_5"]
+script = ExtResource("2_unitplacement")
+character_id = &"archer_basic"
+position = Vector2(14, 8)
+
+[sub_resource type="Resource" id="UnitPlacementDef_archer_6"]
+script = ExtResource("2_unitplacement")
+character_id = &"archer_basic"
+position = Vector2(16, -8)
+
+[sub_resource type="Resource" id="UnitPlacementDef_archer_7"]
+script = ExtResource("2_unitplacement")
+character_id = &"archer_basic"
+position = Vector2(16, -4)
+
+[sub_resource type="Resource" id="UnitPlacementDef_archer_8"]
+script = ExtResource("2_unitplacement")
+character_id = &"archer_basic"
+position = Vector2(16, 0)
+
+[sub_resource type="Resource" id="UnitPlacementDef_archer_9"]
+script = ExtResource("2_unitplacement")
+character_id = &"archer_basic"
+position = Vector2(16, 4)
+
+[sub_resource type="Resource" id="UnitPlacementDef_archer_10"]
+script = ExtResource("2_unitplacement")
+character_id = &"archer_basic"
+position = Vector2(16, 8)
+
+[resource]
+script = ExtResource("1_teamsetup")
+units = [SubResource("UnitPlacementDef_fighter_1"), SubResource("UnitPlacementDef_fighter_2"), SubResource("UnitPlacementDef_fighter_3"), SubResource("UnitPlacementDef_fighter_4"), SubResource("UnitPlacementDef_fighter_5"), SubResource("UnitPlacementDef_fighter_6"), SubResource("UnitPlacementDef_fighter_7"), SubResource("UnitPlacementDef_fighter_8"), SubResource("UnitPlacementDef_fighter_9"), SubResource("UnitPlacementDef_fighter_10"), SubResource("UnitPlacementDef_fighter_11"), SubResource("UnitPlacementDef_fighter_12"), SubResource("UnitPlacementDef_fighter_13"), SubResource("UnitPlacementDef_fighter_14"), SubResource("UnitPlacementDef_fighter_15"), SubResource("UnitPlacementDef_fighter_16"), SubResource("UnitPlacementDef_fighter_17"), SubResource("UnitPlacementDef_fighter_18"), SubResource("UnitPlacementDef_fighter_19"), SubResource("UnitPlacementDef_fighter_20"), SubResource("UnitPlacementDef_archer_1"), SubResource("UnitPlacementDef_archer_2"), SubResource("UnitPlacementDef_archer_3"), SubResource("UnitPlacementDef_archer_4"), SubResource("UnitPlacementDef_archer_5"), SubResource("UnitPlacementDef_archer_6"), SubResource("UnitPlacementDef_archer_7"), SubResource("UnitPlacementDef_archer_8"), SubResource("UnitPlacementDef_archer_9"), SubResource("UnitPlacementDef_archer_10")]

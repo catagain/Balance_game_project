@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="SkillDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/data/SkillDef.gd" id="1_skilldef"]
+
+[resource]
+script = ExtResource("1_skilldef")
+id = &"fortress_taunt"
+display_name = "Fortress Taunt"
+trigger_hits = 4
+power_ratio = 0.0
+target_rule = &"self"
+effect_type = &"knockback_minions"
+params = {
+"knockback_radius": 4.8,
+"knockback_distance": 7.0
+}

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="LevelDatabase" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://Scripts/data/LevelDatabase.gd" id="1_leveldb"]
+[ext_resource type="Resource" path="res://Data/Levels/level_001_opening.tres" id="2_level_001"]
+[ext_resource type="Resource" path="res://Data/Levels/level_002_ridge.tres" id="3_level_002"]
+
+[resource]
+script = ExtResource("1_leveldb")
+levels = [ExtResource("2_level_001"), ExtResource("3_level_002")]

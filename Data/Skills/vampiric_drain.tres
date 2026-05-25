@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="SkillDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/data/SkillDef.gd" id="1_skilldef"]
+
+[resource]
+script = ExtResource("1_skilldef")
+id = &"vampiric_drain"
+display_name = "Vampiric Drain"
+trigger_hits = 4
+power_ratio = 1.6
+target_rule = &"self"
+effect_type = &"vampiric_drain"
+params = {
+"duration": 5.0,
+"atk_multiplier": 1.4,
+"spd_multiplier": 1.3,
+"drain_per_sec": 3.0,
+"lifesteal_ratio": 0.35
+}

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="LevelDef" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://Scripts/data/LevelDef.gd" id="1_leveldef"]
+[ext_resource type="Resource" path="res://Data/Levels/level_002_ridge_left.tres" id="2_left_team"]
+[ext_resource type="Resource" path="res://Data/Levels/level_002_ridge_right.tres" id="3_right_team"]
+[ext_resource type="PackedScene" path="res://Scenes/Maps/ridge_board.tscn" id="4_map"]
+
+[resource]
+script = ExtResource("1_leveldef")
+id = &"level_002_ridge"
+display_name = "Ridge Clash"
+description = "高低起伏更明顯的地圖，雙方 5 人，陣型更分散。"
+map_scene = ExtResource("4_map")
+map_id = &"ridge_board"
+tile_size = 2.2
+round_time_limit = 105.0
+map_rotation_speed = 1.5
+left_team = ExtResource("2_left_team")
+right_team = ExtResource("3_right_team")
+rules_overrides = {
+"retreat_edge_inset": 0.0
+}
+meta = {
+"recommended_score": 1,
+"theme": "ridge"
+}

@@ -1,0 +1,25 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/BoardMap.gd" id="1_boardmap"]
+
+[node name="RidgeBoard" type="Node3D"]
+script = ExtResource("1_boardmap")
+board_width = 30
+board_depth = 26
+tile_size = 2.2
+tile_box_size = Vector3(2, 0.4, 2)
+height_amp_x = 1.1
+height_amp_z = 0.45
+freq_x = 0.38
+freq_z = 0.9
+offset_x = 1.5
+offset_z = -0.75
+base_color = Color(0.24, 0.21, 0.16, 1)
+height_tint = Color(0.18, 0.14, 0.06, 1)
+middle_obstacles_enabled = true
+obstacle_count = 9
+obstacle_radius = 1.85
+obstacle_height = 2.8
+obstacle_spacing = 6.4
+obstacle_z_step = 3.0
+obstacle_color = Color(0.45, 0.39, 0.32, 1)

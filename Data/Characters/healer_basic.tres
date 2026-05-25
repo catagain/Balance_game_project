@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="CharacterDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://Scripts/data/CharacterDef.gd" id="1_characterdef"]
+[ext_resource type="Resource" path="res://Data/Skills/healing_wave.tres" id="2_skill"]
+
+[resource]
+script = ExtResource("1_characterdef")
+id = &"healer_basic"
+display_name = "Healer"
+role = &"healer"
+max_hp = 270.0
+attack = 22.0
+defense = 5.0
+speed = 1.1
+collision_radius = 0.62
+skill = ExtResource("2_skill")
+visual_id = &"healer"
+tags = [&"support", &"backline"]

@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="TeamSetupDef" load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://Scripts/data/TeamSetupDef.gd" id="1_teamsetup"]
+[ext_resource type="Script" path="res://Scripts/data/UnitPlacementDef.gd" id="2_unitplacement"]
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_1"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(12, -4)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_2"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(10, -1)
+
+[sub_resource type="Resource" id="UnitPlacementDef_tank_1"]
+script = ExtResource("2_unitplacement")
+character_id = &"tank_basic"
+position = Vector2(13, 1)
+
+[sub_resource type="Resource" id="UnitPlacementDef_fighter_3"]
+script = ExtResource("2_unitplacement")
+character_id = &"fighter_basic"
+position = Vector2(10, 4)
+
+[sub_resource type="Resource" id="UnitPlacementDef_healer_1"]
+script = ExtResource("2_unitplacement")
+character_id = &"healer_basic"
+position = Vector2(14, -2)
+
+[resource]
+script = ExtResource("1_teamsetup")
+units = [SubResource("UnitPlacementDef_fighter_1"), SubResource("UnitPlacementDef_fighter_2"), SubResource("UnitPlacementDef_tank_1"), SubResource("UnitPlacementDef_fighter_3"), SubResource("UnitPlacementDef_healer_1")]
